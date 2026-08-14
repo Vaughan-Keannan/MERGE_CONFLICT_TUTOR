@@ -1,0 +1,2 @@
+# MERGE_CONFLICT_TUTOR
+Tutor session that covers MERGE CONFLICTS and GitHub BRANCHES
