@@ -11,11 +11,13 @@ namespace MERGE_CONFLICT_EXAMPLE
         static void Main(string[] args)
         {
             Console.WriteLine("Hello, World");
-<<<<<<< Updated upstream
+
             Console.WriteLine("This is a C# console app");
-=======
+
             Console.WriteLine("This is a C# console application for Farwell branch on GitHub");
->>>>>>> Stashed changes
+
+            Console.WriteLine("This is a C# console application for GitHub merge conflicts");
+
             Console.WriteLine("Running on .NET 4.8 with C# features");
         }
     }
